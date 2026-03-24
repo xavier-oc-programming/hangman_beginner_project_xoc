@@ -1,0 +1,8 @@
+# This project uses only Python's standard library — no third-party packages needed.
+# Both the basic and advanced versions run with a plain Python 3.10+ installation.
+#
+# To run the basic version:
+#   cd task && python main.py
+#
+# To run the advanced version:
+#   cd advanced && python main.py
